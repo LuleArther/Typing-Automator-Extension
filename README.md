@@ -107,12 +107,6 @@ Works on virtually any website including:
 - **Keyboard Shortcuts**: Start typing with one click after setup
 - **Multiple Fields**: Click different fields to type in multiple places
 
-## Admin Features
-
-- Hidden admin panel (click settings icon 5 times)
-- Password: `Katumb@@2222`
-- Force expiration for testing
-
 ## Troubleshooting
 
 **Extension Not Working?**
@@ -141,7 +135,7 @@ Works on virtually any website including:
 
 For support or activation keys:
 - WhatsApp: +256764894987
-- Email: arther@coderaug.com
+- Email: coderaug@gmail.com
 
 ## Version History
 
@@ -157,4 +151,4 @@ This extension is proprietary software. Activation required for full functionali
 
 ---
 
-© 2024 Typing Automator. All rights reserved.
+© 2026 Typing Automator. All rights reserved.
