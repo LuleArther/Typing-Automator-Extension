@@ -76,7 +76,7 @@ A powerful typing automation tool for Chrome that simulates human-like typing on
    - Click the copy button to copy it
 
 2. **Purchase an Activation Key**
-   - Contact via WhatsApp: +256789507289
+  - Contact via WhatsApp: +256764894987
    - Provide your machine code
    - Choose your plan:
      - 3-Day Trial
@@ -140,7 +140,7 @@ Works on virtually any website including:
 ## Support
 
 For support or activation keys:
-- WhatsApp: +256789507289
+- WhatsApp: +256764894987
 - Email: arther@coderaug.com
 
 ## Version History
