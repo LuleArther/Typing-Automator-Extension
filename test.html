@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Automator Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .test-section h2 {
+            color: #666;
+            margin-top: 0;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .no-paste {
+            background: #fffbf0;
+            border: 1px solid #ffcc00;
+        }
+        .contenteditable {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            min-height: 100px;
+            background: white;
+        }
+        .info {
+            background: #e3f2fd;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+            color: #1976d2;
+        }
+    </style>
+</head>
+<body>
+    <h1>Typing Automator Extension Test Page</h1>
+    
+    <div class="test-section">
+        <h2>Regular Input Field</h2>
+        <input type="text" placeholder="Click here and the extension will type..." />
+    </div>
+
+    <div class="test-section">
+        <h2>Textarea</h2>
+        <textarea placeholder="Multi-line text will be typed here..."></textarea>
+    </div>
+
+    <div class="test-section">
+        <h2>Input with Paste Disabled</h2>
+        <div class="info">This input field has paste disabled - perfect for testing the extension!</div>
+        <input type="text" 
+               class="no-paste" 
+               placeholder="Paste is disabled here - use the extension to type!"
+               onpaste="return false;" />
+    </div>
+
+    <div class="test-section">
+        <h2>Textarea with Paste Disabled</h2>
+        <textarea class="no-paste" 
+                  placeholder="Paste is disabled in this textarea too..."
+                  onpaste="return false;"></textarea>
+    </div>
+
+    <div class="test-section">
+        <h2>ContentEditable Div</h2>
+        <div contenteditable="true" class="contenteditable">
+            Click here to edit this content...
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>ContentEditable with Paste Disabled</h2>
+        <div contenteditable="true" 
+             class="contenteditable no-paste"
+             onpaste="return false;">
+            Paste is disabled here too - use the extension!
+        </div>
+    </div>
+
+    <script>
+        // Log typing events for debugging
+        document.addEventListener('input', function(e) {
+            console.log('Input event:', e.target.value || e.target.textContent);
+        });
+        
+        // Show paste attempt alerts
+        document.querySelectorAll('.no-paste').forEach(element => {
+            element.addEventListener('paste', function(e) {
+                e.preventDefault();
+                alert('Paste is disabled on this field! Use the Typing Automator extension to type text.');
+                return false;
+            });
+        });
+    </script>
+</body>
+</html>
